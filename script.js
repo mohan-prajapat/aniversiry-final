@@ -19,7 +19,7 @@ const letterParagraphs = [
 const quizQuestions = [
   { question: "Who said 'I love you' first..?", answers: ["me", "you", "we both did"], correct: 1 },
   { question: "When did we talk for the first time..?", answers: ["4 Dec.", "14 Dec", "24 Dec "], correct: 1 },
-  { question: "When we met first time offline..?", answers: ["25 June", "20 June", "15 June"], correct: 2 },
+  { question: "When we met first time offline..?", answers: ["25 June", "20 June", "15 June"], correct: 0 },
   { question: "Which quality about me you felt for it..?", answers: ["the carring side of me ", "the comfort i provide", "the way I LOVE YOU 💌"], correct: [0, 1, 2] },
   { question: "Who LOVES the most..?", answers: ["TANMAY", "ANKITA", "WE BOTH"], correct: 0 },
   { question: "What do you craves for..?", answers: ["a long &amp; tight hug", "one kiss", "just more time together"], correct: [0, 1, 2] },
